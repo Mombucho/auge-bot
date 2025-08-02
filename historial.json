@@ -1,0 +1,9 @@
+{
+  "historial": [
+    {
+      "fecha": "2025-08-02",
+      "ciclo": "Ciclo 3",
+      "evento": "Evaluaci\u00f3n",
+      "modelo": "AugePredictor_v4",
+      "resultado": {
+        "prediccion": 

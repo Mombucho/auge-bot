@@ -1,0 +1,54 @@
+{
+  "logging": {
+    "archivo_log": "logs/validacion_{fecha}.log",
+    "archivo_validacion": "logs/validacion_{fecha}.json"
+  },
+  "simulacion": {
+    "rondas_a_simular": 150,
+    "modo": "ciclico",
+    "umbral_confianza": 0.82,
+    "velocidad_ejecucion": "normal"
+  },
+  "datos": {
+    "usar_rondas_historicas": true,
+    "archivo_rondas": "c:/auge-bot/rondas/rondas_julio.csv",
+    "formato_archivo": "csv"
+  },
+  "visualizacion": {
+    "mostrar_grafico": true,
+    "tipo_grafico": "heatmap",
+    "archivo_grafico": "resultados/grafico_julio.png"
+  },
+  "salida": {
+    "guardar_resultados": true,
+    "archivo_salida": "resultados/resultados_julio.json"
+  },
+  "modelo": {
+    "usar_modelo_predictivo": true,
+    "tipo_modelo": "xgboost",
+    "entrenamiento_automatico": false,
+    "archivo_modelo": "modelo/xgb_model.pkl",
+    "features": ["secuencia", "frecuencia", "ciclo_actual"],
+    "target": "ganador",
+    "evaluar_resultados": true,
+    "metricas": ["accuracy", "f1_score", "recall"],
+    "comparar_modelos": true,
+    "modelos": [
+      {
+        "tipo": "xgboost",
+        "archivo": "modelo/xgb_model.pkl"
+      },
+      {
+        "tipo": "random_forest",
+        "archivo": "modelo/rf_model.pkl"
+      }
+    ]
+  },
+  "ciclos": {
+    "detectar": true,
+    "tipo": "estado",
+    "longitud_minima": 3,
+    "detectar_anomalias": true,
+    "exportar": true
+  }
+}

@@ -1,0 +1,55 @@
+2025-07-28 10:56:58,403 [INFO]: Estilo 'style.qss' aplicado correctamente.
+2025-07-28 10:56:58,583 [INFO]: Interfaz del bot mostrada al usuario.
+2025-07-28 10:58:10,935 [INFO]: Estilo 'style.qss' aplicado correctamente.
+2025-07-28 10:58:11,111 [INFO]: Interfaz del bot mostrada al usuario.
+2025-07-28 11:02:22,930 [INFO]: Estilo 'style.qss' aplicado correctamente.
+2025-07-28 11:02:23,086 [INFO]: Interfaz del bot mostrada al usuario.
+2025-07-28 11:05:35,665 [INFO]: Estilo 'style.qss' aplicado correctamente.
+2025-07-28 11:05:35,889 [INFO]: Interfaz del bot mostrada al usuario.
+2025-07-28 11:05:36,170 [INFO]: Estilo 'style.qss' aplicado correctamente.
+2025-07-28 11:05:36,326 [INFO]: Interfaz del bot mostrada al usuario.
+2025-07-28 11:05:41,375 [INFO]: Estilo 'style.qss' aplicado correctamente.
+2025-07-28 11:05:41,549 [INFO]: Interfaz del bot mostrada al usuario.
+2025-07-28 11:15:32,441 [INFO]: Estilo 'style.qss' aplicado correctamente.
+2025-07-28 11:15:32,602 [INFO]: Interfaz del bot mostrada al usuario.
+2025-07-28 11:21:45,107 [INFO]: Estilo 'style.qss' aplicado correctamente.
+2025-07-28 11:21:45,265 [INFO]: Interfaz del bot mostrada al usuario.
+2025-07-28 14:14:21,496 [ERROR]: Error durante la ejecución principal: Faltan columnas necesarias: {'secuencia', 'ciclo_actual', 'frecuencia'}
+2025-07-28 14:22:17,902 [ERROR]: Error durante la ejecución principal: Faltan columnas necesarias: {'frecuencia', 'secuencia', 'ciclo_actual'}
+2025-07-28 15:17:30,552 [INFO]: Iniciando ejecución del bot.
+2025-07-28 15:17:30,552 [INFO]: Configuración cargada.
+2025-07-28 15:17:30,552 [INFO]: CSV verificado o creado: c:/auge-bot/rondas/rondas_julio.csv
+2025-07-28 15:17:30,554 [INFO]: Datos cargados. Forma: (2, 3)
+2025-07-28 15:17:30,554 [INFO]: Modelo cargado.
+2025-07-28 15:17:30,554 [INFO]: Predicciones generadas.
+2025-07-28 15:17:30,562 [INFO]: Resultados guardados.
+2025-07-28 15:17:30,702 [INFO]: Gráfico de predicciones generado.
+2025-07-28 15:17:30,703 [INFO]: Inicializando GUI.
+2025-07-28 15:17:30,704 [INFO]: \U0001f3a8 Estilo 'style.qss' aplicado correctamente.
+2025-07-28 15:17:30,816 [INFO]: Archivo creado: historial.csv
+2025-07-28 15:17:30,823 [INFO]: Historial cargado: 0 registros
+2025-07-28 15:17:30,887 [INFO]: Interfaz DashboardAuge mostrada.
+2025-07-28 15:20:22,285 [INFO]: Iniciando ejecución del bot.
+2025-07-28 15:20:22,285 [INFO]: Configuración cargada.
+2025-07-28 15:20:22,285 [INFO]: CSV verificado o creado: c:/auge-bot/rondas/rondas_julio.csv
+2025-07-28 15:20:22,287 [INFO]: Datos cargados. Forma: (2, 3)
+2025-07-28 15:20:22,287 [INFO]: Modelo cargado.
+2025-07-28 15:20:22,287 [INFO]: Predicciones generadas.
+2025-07-28 15:20:22,289 [INFO]: Resultados guardados.
+2025-07-28 15:20:22,366 [INFO]: Gráfico de predicciones generado.
+2025-07-28 15:20:22,366 [INFO]: Inicializando GUI.
+2025-07-28 15:20:22,366 [INFO]: \U0001f3a8 Estilo 'style.qss' aplicado correctamente.
+2025-07-28 15:20:22,462 [INFO]: Historial cargado: 0 registros
+2025-07-28 15:20:22,524 [INFO]: Interfaz DashboardAuge mostrada.
+2025-07-28 15:22:13,148 [INFO]: Iniciando ejecución del bot.
+2025-07-28 15:22:13,149 [INFO]: Configuración cargada.
+2025-07-28 15:22:13,149 [INFO]: CSV verificado o creado: c:/auge-bot/rondas/rondas_julio.csv
+2025-07-28 15:22:13,151 [INFO]: Datos cargados. Forma: (2, 3)
+2025-07-28 15:22:13,151 [INFO]: Modelo cargado.
+2025-07-28 15:22:13,151 [INFO]: Predicciones generadas.
+2025-07-28 15:22:13,153 [INFO]: Resultados guardados.
+2025-07-28 15:22:13,233 [INFO]: Gráfico de predicciones generado.
+2025-07-28 15:22:13,233 [INFO]: Inicializando GUI.
+2025-07-28 15:22:13,234 [WARNING]: \u26a0\ufe0f No se encontró 'style.qss'. Se usará estilo predeterminado.
+2025-07-28 15:22:13,331 [INFO]: Historial cargado: 0 registros
+2025-07-28 15:22:13,388 [INFO]: Interfaz DashboardAuge mostrada.

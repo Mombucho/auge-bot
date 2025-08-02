@@ -1,0 +1,14 @@
+{
+  "include": [
+    "main.py",
+    "scripts",
+    "utils",
+    "config"
+  ],
+  "extraPaths": [
+    "./scripts",
+    "./utils",
+    "./config"
+  ],
+  "typeCheckingMode": "basic"
+}
